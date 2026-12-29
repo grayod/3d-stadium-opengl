@@ -1,0 +1,11 @@
+Model Information:
+* title:	SAIC Z7 SEDAN
+* source:	https://sketchfab.com/3d-models/saic-z7-sedan-d4b7e59117044666b98c5795e65721ea
+* author:	GARAGISTA (https://sketchfab.com/-garagista1753d1)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "SAIC Z7 SEDAN" (https://sketchfab.com/3d-models/saic-z7-sedan-d4b7e59117044666b98c5795e65721ea) by GARAGISTA (https://sketchfab.com/-garagista1753d1) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

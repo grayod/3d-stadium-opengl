@@ -1,0 +1,11 @@
+Model Information:
+* title:	Manchester United
+* source:	https://sketchfab.com/3d-models/manchester-united-8752448db55a453693027e40c386023d
+* author:	Suraj-456tyu (https://sketchfab.com/Suraj-456tyu)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Manchester United" (https://sketchfab.com/3d-models/manchester-united-8752448db55a453693027e40c386023d) by Suraj-456tyu (https://sketchfab.com/Suraj-456tyu) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

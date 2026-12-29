@@ -1,0 +1,509 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "Open Asset Import Library (assimp v6.0.0)"
+ },
+ "extensionsUsed": [
+  "KHR_materials_volume",
+  "FB_ngon_encoding"
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC3",
+   "max": [
+    16.632816314697266,
+    17.34500503540039,
+    38.77387619018555
+   ],
+   "min": [
+    -16.516847610473633,
+    -14.91641616821289,
+    -0.0008965952438302338
+   ]
+  },
+  {
+   "bufferView": 1,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC3",
+   "max": [
+    0.9999505281448364,
+    0.9997483491897583,
+    0.9999719262123108
+   ],
+   "min": [
+    -0.9998739361763,
+    -0.9995719790458679,
+    -0.999900758266449
+   ]
+  },
+  {
+   "bufferView": 2,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC2",
+   "max": [
+    3.291057586669922,
+    16.519929885864258
+   ],
+   "min": [
+    -1.5152122974395752,
+    -1.1761364936828613
+   ]
+  },
+  {
+   "bufferView": 3,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC2",
+   "max": [
+    3.291057586669922,
+    16.519929885864258
+   ],
+   "min": [
+    -1.5152122974395752,
+    -1.1761364936828613
+   ]
+  },
+  {
+   "bufferView": 4,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC2",
+   "max": [
+    1.0,
+    0.9996291399002075
+   ],
+   "min": [
+    0.0,
+    0.8503709435462952
+   ]
+  },
+  {
+   "bufferView": 5,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 3406,
+   "type": "VEC2",
+   "max": [
+    3.291057586669922,
+    16.519929885864258
+   ],
+   "min": [
+    -1.5152122974395752,
+    -1.1761364936828613
+   ]
+  },
+  {
+   "bufferView": 6,
+   "byteOffset": 0,
+   "componentType": 5123,
+   "count": 14541,
+   "type": "SCALAR",
+   "max": [
+    3405
+   ],
+   "min": [
+    0
+   ]
+  },
+  {
+   "bufferView": 7,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC3",
+   "max": [
+    20.722705841064453,
+    21.449251174926758,
+    41.71905517578125
+   ],
+   "min": [
+    -19.639070510864258,
+    -18.71371841430664,
+    10.643726348876953
+   ]
+  },
+  {
+   "bufferView": 8,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC3",
+   "max": [
+    0.9994515180587769,
+    0.9999213814735413,
+    0.9998296499252319
+   ],
+   "min": [
+    -0.9989362955093384,
+    -0.9991684556007385,
+    -0.9930616617202759
+   ]
+  },
+  {
+   "bufferView": 9,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC2",
+   "max": [
+    1.0,
+    1.0
+   ],
+   "min": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "bufferView": 10,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC2",
+   "max": [
+    1.0,
+    1.0
+   ],
+   "min": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "bufferView": 11,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC2",
+   "max": [
+    1.0,
+    0.9996291399002075
+   ],
+   "min": [
+    1.0,
+    0.9996291399002075
+   ]
+  },
+  {
+   "bufferView": 12,
+   "byteOffset": 0,
+   "componentType": 5126,
+   "count": 4320,
+   "type": "VEC2",
+   "max": [
+    1.0,
+    1.0
+   ],
+   "min": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "bufferView": 13,
+   "byteOffset": 0,
+   "componentType": 5123,
+   "count": 6480,
+   "type": "SCALAR",
+   "max": [
+    4319
+   ],
+   "min": [
+    0
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 474700,
+   "uri": "scene.bin"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 40872,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 40872,
+   "byteLength": 40872,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 81744,
+   "byteLength": 27248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 108992,
+   "byteLength": 27248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 136240,
+   "byteLength": 27248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 163488,
+   "byteLength": 27248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 190736,
+   "byteLength": 29082,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 219820,
+   "byteLength": 51840,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 271660,
+   "byteLength": 51840,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 323500,
+   "byteLength": 34560,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 358060,
+   "byteLength": 34560,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 392620,
+   "byteLength": 34560,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 427180,
+   "byteLength": 34560,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 461740,
+   "byteLength": 12960,
+   "target": 34963
+  }
+ ],
+ "images": [
+  {
+   "name": "Bark001_2K_JPG_Mat_baseColor.png",
+   "uri": "textures/bark_baseColor.png",
+   "mimeType": "image/png"
+  },
+  {
+   "name": "Sakura_Mat_baseColor.png",
+   "uri": "textures/sakura_baseColor.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Bark001_2K_JPG_Mat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9577051401138306
+   },
+   "doubleSided": true
+  },
+  {
+   "name": "Sakura_Mat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9577051401138306
+   },
+   "alphaMode": "BLEND",
+   "doubleSided": true
+  },
+  {
+   "name": "DefaultMaterial"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Sakura_Bark001_2K_JPG_Mat_0",
+   "primitives": [
+    {
+     "mode": 4,
+     "material": 0,
+     "indices": 6,
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TEXCOORD_1": 3,
+      "TEXCOORD_2": 4,
+      "TEXCOORD_3": 5
+     }
+    }
+   ]
+  },
+  {
+   "name": "Sakura_Sakura_Mat_0",
+   "primitives": [
+    {
+     "mode": 4,
+     "material": 1,
+     "indices": 13,
+     "attributes": {
+      "POSITION": 7,
+      "NORMAL": 8,
+      "TEXCOORD_0": 9,
+      "TEXCOORD_1": 10,
+      "TEXCOORD_2": 11,
+      "TEXCOORD_3": 12
+     }
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Sketchfab_model",
+   "matrix": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.220446049250313e-16,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    2.220446049250313e-16,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "Sakura.fbx",
+   "matrix": [
+    0.009999999776482582,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.009999999776482582,
+    0.0,
+    0.0,
+    -0.009999999776482582,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "children": [
+    2
+   ]
+  },
+  {
+   "name": "RootNode",
+   "children": [
+    3
+   ]
+  },
+  {
+   "name": "Sakura",
+   "matrix": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.220446049250313e-16,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    2.220446049250313e-16,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "children": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Sakura_Bark001_2K_JPG_Mat_0",
+   "mesh": 0
+  },
+  {
+   "name": "Sakura_Sakura_Mat_0",
+   "mesh": 1
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  }
+ ],
+ "scene": 0
+}

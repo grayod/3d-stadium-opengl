@@ -1,0 +1,11 @@
+Model Information:
+* title:	2025 Rimac Nevera R
+* source:	https://sketchfab.com/3d-models/2025-rimac-nevera-r-8fdffe07d3944475b3f9543451347b54
+* author:	OUTPISTON (https://sketchfab.com/outpiston)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2025 Rimac Nevera R" (https://sketchfab.com/3d-models/2025-rimac-nevera-r-8fdffe07d3944475b3f9543451347b54) by OUTPISTON (https://sketchfab.com/outpiston) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

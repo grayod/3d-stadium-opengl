@@ -1,0 +1,8 @@
+Model Information:
+* title:	Dodge Charger Daytona EV (2026)
+* source:	https://sketchfab.com/3d-models/dodge-charger-daytona-ev-2026-1fe6eaf7873145108e561746ecf0cb7e
+* author:	geyges (https://sketchfab.com/geyges)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
